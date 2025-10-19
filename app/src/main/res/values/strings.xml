@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Hospital</string>
+    <string name="buttonText_make_an_appointment">Сделать запись</string>
+    <string name="text_enter_snils">Введите номер СНИЛС</string>
+    <string name="text_enter_name">Введите ФИО пациента</string>
+    <string name="buttonText_choose_date">Выберите дату</string>
+    <string name="buttonText_choose_time">Выберите время</string>
+    <string name="error_date_before_current">Выберите дату, не ранее текущей</string>
+    <string name="chosen_date">Дата приема: </string>
+    <string name="chosen_time">время приема: </string>
+    <string name="fill_all_fields">Заполните все поля</string>
+    <string name="select_correct_time">Выберите время между 9:00 и 21:00</string>
+    <string name="apply_appointment">Подтверждение записи</string>
+    <string name="buttonText_our_specialists">Наши специалисты</string>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="buttonText_my_visits">Мои посещения</string>
+    <string name="text_fragment_hint_choose_data">Выберите интересующие вас данные</string>
+    <string name="buttonText_history">история</string>
+    <string name="buttonText_upcoming_appointments">текущие записи</string>
+    <string name="text_delete_sure">Вы уверены, что хотите удалить эту запись?</string>
+    <string name="text_delete">Удалить запись</string>
+    <string name="yes">Да</string>
+    <string name="cancel">Отмена</string>
+</resources>

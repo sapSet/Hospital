@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_make_appointment"
+        android:title="Записаться к врачу"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_specialists"
+        android:title="Наши специалисты"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_my_appointments"
+        android:title="Мои записи"
+        app:showAsAction="never" />
+</menu>
